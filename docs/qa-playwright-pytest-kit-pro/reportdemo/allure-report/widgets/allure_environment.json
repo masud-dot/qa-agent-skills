@@ -1,0 +1,1 @@
+[{"name":"report_name","values":["Pinecrest Tickets"]},{"name":"base_url","values":["http://127.0.0.1:59197"]},{"name":"browser","values":["chromium"]},{"name":"python","values":["3.12.10"]},{"name":"pytest","values":["9.2.0"]},{"name":"os","values":["Windows 11"]},{"name":"playwright","values":["1.65.3"]}]

@@ -1,0 +1,4 @@
+URL: http://127.0.0.1:59197/cart
+Browser console errors and warnings (2):
+[error] Failed to load resource: the server responded with a status of 503 (Service Unavailable) (http://127.0.0.1:59197/api/stock/jazz:0)
+[error] stock check failed stock 503 (http://127.0.0.1:59197/event/jazz:31)
