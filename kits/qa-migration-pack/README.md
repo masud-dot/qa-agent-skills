@@ -1,5 +1,9 @@
 # QA Migration Pack: Selenium to Playwright (Python)
 
+**Language:** Python + pytest  
+**Works with:** Claude Code (fully tested), Codex CLI and Antigravity (tested), Gemini CLI, Cursor and Copilot (Agent Skills format, not fully tested). Install steps: [main README](../../README.md#install).  
+**Demo before you buy:** [live demo reports](https://masud-dot.github.io/qa-agent-skills/#qa-migration-pack)
+
 ## Title and tagline
 **Title:** QA Migration Pack: Selenium to Playwright (Python)
 

@@ -1,10 +1,36 @@
 # QA Agent Skills
 
-Claude Code skill kits for QA engineers working in Python: Playwright + pytest UI and API testing, migration, contract and performance testing, and AI/LLM quality engineering.
+Agent skill kits for QA engineers working in **Python + pytest**: Playwright UI and API testing, migration, contract and performance testing, and AI/LLM quality engineering.
+
+**Language:** Python + pytest. The k6, promptfoo and Pact skills test apps written in any language.
+
+**Works with:** these are standard Agent Skills (`SKILL.md` folders).
+
+| Agent | Status |
+|---|---|
+| Claude Code | Fully tested (every demo run below) |
+| Codex CLI | Tested: skills found and used |
+| Antigravity CLI | Tested: skills found and used |
+| Gemini CLI | Skills detected; full run not finished yet (Google API quota) |
+| Cursor, Copilot and other Agent Skills agents | Should work, not tested |
+
+Four skills call the `claude` CLI and need Claude Code: qa-playwright-agents-python, deepeval-pytest-suite (its default AI judge), promptfoo-ci-gate (to record answers) and mcp-server-test-suite (its tool-selection evals).
+
+### Install
+
+| Agent | Put each skill folder in |
+|---|---|
+| Claude Code | `/plugin install` from the kit zip, or `.claude/skills/` |
+| Codex CLI, Antigravity | `.agents/skills/` in your project |
+| Gemini CLI | `.gemini/skills/` in your project |
+
+Some skills run Python scripts. In Codex on Windows, its sandbox can block `python`; when Codex asks, approve running the command outside the sandbox.
 
 Each skill is checked against a real demo project before it ships. That includes negative checks: bugs planted on purpose that the skill has to catch.
 
 **Live demo reports:** https://masud-dot.github.io/qa-agent-skills/
+
+**See before you buy:** every product has its real demo report on the site above, so you can check it before buying.
 
 This repo is the showcase: sales pages and the real demo reports. The skills themselves are sold on Agensi (links coming soon).
 
@@ -25,6 +51,7 @@ Early access: if you buy a pack now, every skill added to it later is included f
 
 | Skill | Demo result |
 |---|---|
+| Base kit (7 skills) | 33 passed against the live saucedemo.com shop (UI + API) |
 | qa-auth-state | 41 passed; cold/warm login, parallel workers, revoked session, wrong password checked |
 | qa-test-data-factory | 37 passed; crash cleanup, lost ledger, PII checks |
 | qa-network-mocking | 91 passed; backend down, chaos faults, HAR record and replay with secrets redacted |
@@ -39,7 +66,7 @@ Early access: if you buy a pack now, every skill added to it later is included f
 | promptfoo-ci-gate | 100 passed; gate blocks a regression that promptfoo's own pass-rate threshold lets through |
 | mcp-server-test-suite | 212 passed; 4 test layers incl. MCP Inspector, 8 planted server bugs |
 | selenium-to-playwright | 144 passed incl. real Selenium run; migrated suite 71 s to 9 s with same results |
-| pact-contract-tests | 71 passed; real Pact Broker, can-i-deploy blocks a breaking provider change |
+| pact-contract-tests | 71 passed (70 + 1 broker test that needs Docker); real Pact Broker, can-i-deploy blocks a breaking provider change |
 | k6-script-generator | 75 passed with k6; slow endpoint and error spike drills fail the thresholds |
 
 ## Upcoming

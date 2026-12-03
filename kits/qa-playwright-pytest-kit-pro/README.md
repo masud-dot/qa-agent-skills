@@ -1,5 +1,10 @@
 # QA Playwright Pytest Kit Pro: 9 Advanced Skills
 
+**Language:** Python + pytest  
+**Works with:** Claude Code (fully tested), Codex CLI and Antigravity (tested), Gemini CLI, Cursor and Copilot (Agent Skills format, not fully tested). Install steps: [main README](../../README.md#install).  
+**Demo before you buy:** [live demo reports](https://masud-dot.github.io/qa-agent-skills/#qa-playwright-pytest-kit-pro)
+**Note:** qa-playwright-agents-python needs Claude Code (it runs `claude -p --agent`).
+
 ## Title and tagline
 **Title:** QA Playwright Pytest Kit Pro: 9 Advanced Skills
 

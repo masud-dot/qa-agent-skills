@@ -1,5 +1,10 @@
 # AI Quality Engineer Pack: 4 Claude Code QA Skills
 
+**Language:** Python + pytest  
+**Works with:** Claude Code (fully tested), Codex CLI and Antigravity (tested), Gemini CLI, Cursor and Copilot (Agent Skills format, not fully tested). Install steps: [main README](../../README.md#install).  
+**Demo before you buy:** [live demo reports](https://masud-dot.github.io/qa-agent-skills/#ai-quality-engineer-pack)
+**Note:** deepeval-pytest-suite (default judge), promptfoo-ci-gate (recording) and mcp-server-test-suite (tool-selection evals) call the `claude` CLI, so use Claude Code for those parts.
+
 ## Title and tagline
 **Title:** AI Quality Engineer Pack: 4 Claude Code QA Skills
 
